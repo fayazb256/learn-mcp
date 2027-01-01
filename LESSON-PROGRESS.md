@@ -2,9 +2,10 @@
 
 The teacher's bookmark. Not graded, and not evidence that anything is done.
 
-- **Step:** 00, Readiness Check (`step-00-readiness-check`)
-- **Last piece finished:** checks 2, 4, 5, 6 and 7 passed; `NOTES.md` and reflection written; "Talk it through" done; check 3 not passed yet (read 13.6, 13.3, 14.4 and 14.8, then retake)
-- **Next:** check 1 in GitHub Desktop: learner commits `NOTES.md` and `LESSON-PROGRESS.md` (not `.claude/settings.local.json`) to `main` as `step-00: readiness check`; they read the diff and spotted two lines that disagreed, now fixed
-- **After that:** tag `step-00-done`, Push origin, find both on GitHub; then read 13.6, retake check 3, update `NOTES.md` and commit again
-- **Self-tests (still open):** both skills are installed, but their self-tests fail on this Windows laptop because of script bugs (work-checker 35 of 38, practice-questions crashes); offered to write up the bugs for a bootcamp issue
-- **Ideas to check again:** primary key and foreign key, in their own words; 404 means "not found", and an answer still comes back; how `${...}` fills a blank in a message; what `await` does, in their own words; a rule in a prompt is not a permission, and Claude can reach more than the project folder; which skill to start with for a server, and why (explained, not answered); who Stockroom is
+- **Step:** 01, Hello World (`step-01-hello-world`), not started
+- **Last piece finished:** Step 00: all seven checks passed (check 3 on the second try), `NOTES.md` and reflection written, tag `step-00-done` pushed
+- **Next:** open Step 01 in a new session
+- **Self-tests (still open):** work-checker and practice-questions are installed, but their self-tests fail on this Windows laptop because of script bugs (work-checker 35 of 38, practice-questions crashes); offered to write up the bugs for a bootcamp issue. Don't rely on work-checker's report here until they pass
+- **Set up:** `.claude/settings.local.json` blocks `git commit` and `git push` for Claude; it stays on this laptop and is not committed
+- **How they learn best:** one small piece at a time, simple words, an everyday example; GitHub Desktop steps as exact clicks
+- **Ideas to check again:** which path an `if` takes, and reading a `return` line exactly; primary key and foreign key, in their own words; a rule in a prompt is not a permission; which skill to start with for a server, and why; who Stockroom is

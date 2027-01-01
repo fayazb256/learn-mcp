@@ -13,9 +13,9 @@
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Not finished: commit, tag and push still to do | |
+| 1. Git and GitHub | Yes, with help finding the buttons in GitHub Desktop | |
 | 2. The terminal | Yes | |
-| 3. Reading TypeScript | Not yet: needed help, will take it again | |
+| 3. Reading TypeScript | Yes, on the second try, after some hints | 13.6, "What does a signature promise?" |
 | 4. HTTP, JSON and APIs | Yes | |
 | 5. SQL basics | Yes, one part of the query at a time | |
 | 6. Keeping secrets safe | Yes | |
