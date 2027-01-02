@@ -1,0 +1,6 @@
+# Copy this file to .dev.vars and fill in your own values. Never commit .dev.vars.
+# A long random value, for example from: openssl rand -base64 32
+BETTER_AUTH_SECRET=replace-with-a-long-random-value
+# From your Google Cloud project, under Google Auth Platform, Clients
+GOOGLE_CLIENT_ID=replace-me.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=replace-me
